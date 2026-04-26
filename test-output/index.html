@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 22 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" class="navigator-link">
+              <span class="suite-name border-failed">Parabank BDD Automation Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Parabank_BDD_Automation_Suite" class="navigator-link ">
+                    <span>C:\Users\DELL\eclipse-workspace\ParabankBDDFramework\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Parabank_BDD_Automation_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Parabank_BDD_Automation_Suite" class="navigator-link ">
+                    <span>1 group</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Parabank_BDD_Automation_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Parabank_BDD_Automation_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Parabank_BDD_Automation_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Parabank_BDD_Automation_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">34 methods, 22 failed,   12 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" class="hide-methods failed suite-Parabank_BDD_Automation_Suite"> (hide)</a> <!-- hide-methods failed suite-Parabank_BDD_Automation_Suite -->
+                      <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" class="show-methods failed suite-Parabank_BDD_Automation_Suite"> (show)</a> <!-- show-methods failed suite-Parabank_BDD_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Parabank_BDD_Automation_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Transfer with various invalid amounts&quot;, &quot;Transfer Funds Between Accounts&quot;)">runScenario("Transfer with various invalid amounts", "Transfer Funds Between Accounts")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Find transactions by amount&quot;, &quot;Find Transactions&quot;)">runScenario("Find transactions by amount", "Find Transactions")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Attempt to transfer zero amount&quot;, &quot;Transfer Funds Between Accounts&quot;)">runScenario("Attempt to transfer zero amount", "Transfer Funds Between Accounts")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Open a new Checking account successfully&quot;, &quot;Open New Bank Account&quot;)">runScenario("Open a new Checking account successfully", "Open New Bank Account")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Apply for loans with different amounts&quot;, &quot;Request a Loan&quot;)">runScenario("Apply for loans with different amounts", "Request a Loan")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Apply for loans with different amounts&quot;, &quot;Request a Loan&quot;)">runScenario("Apply for loans with different amounts", "Request a Loan")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Successfully transfer funds between accounts&quot;, &quot;Transfer Funds Between Accounts&quot;)">runScenario("Successfully transfer funds between accounts", "Transfer Funds Between Accounts")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Apply for loan with very high amount&quot;, &quot;Request a Loan&quot;)">runScenario("Apply for loan with very high amount", "Request a Loan")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Transfer a large amount between accounts&quot;, &quot;Transfer Funds Between Accounts&quot;)">runScenario("Transfer a large amount between accounts", "Transfer Funds Between Accounts")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Pay bills to multiple payees&quot;, &quot;Bill Payment Service&quot;)">runScenario("Pay bills to multiple payees", "Bill Payment Service")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Open a new Savings account successfully&quot;, &quot;Open New Bank Account&quot;)">runScenario("Open a new Savings account successfully", "Open New Bank Account")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Bill payment with empty payee name&quot;, &quot;Bill Payment Service&quot;)">runScenario("Bill payment with empty payee name", "Bill Payment Service")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Successfully pay a bill with valid payee details&quot;, &quot;Bill Payment Service&quot;)">runScenario("Successfully pay a bill with valid payee details", "Bill Payment Service")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Open multiple account types&quot;, &quot;Open New Bank Account&quot;)">runScenario("Open multiple account types", "Open New Bank Account")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Transfer with various invalid amounts&quot;, &quot;Transfer Funds Between Accounts&quot;)">runScenario("Transfer with various invalid amounts", "Transfer Funds Between Accounts")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Apply for a loan with valid amount and down payment&quot;, &quot;Request a Loan&quot;)">runScenario("Apply for a loan with valid amount and down payment", "Request a Loan")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Apply for loans with different amounts&quot;, &quot;Request a Loan&quot;)">runScenario("Apply for loans with different amounts", "Request a Loan")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Transfer with various invalid amounts&quot;, &quot;Transfer Funds Between Accounts&quot;)">runScenario("Transfer with various invalid amounts", "Transfer Funds Between Accounts")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Open multiple account types&quot;, &quot;Open New Bank Account&quot;)">runScenario("Open multiple account types", "Open New Bank Account")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Find transactions by date range&quot;, &quot;Find Transactions&quot;)">runScenario("Find transactions by date range", "Find Transactions")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Pay bills to multiple payees&quot;, &quot;Bill Payment Service&quot;)">runScenario("Pay bills to multiple payees", "Bill Payment Service")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Find transaction by transaction ID&quot;, &quot;Find Transactions&quot;)">runScenario("Find transaction by transaction ID", "Find Transactions")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Parabank_BDD_Automation_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" class="hide-methods passed suite-Parabank_BDD_Automation_Suite"> (hide)</a> <!-- hide-methods passed suite-Parabank_BDD_Automation_Suite -->
+                      <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" class="show-methods passed suite-Parabank_BDD_Automation_Suite"> (show)</a> <!-- show-methods passed suite-Parabank_BDD_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Parabank_BDD_Automation_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Successful logout after login&quot;, &quot;User Login&quot;)">runScenario("Successful logout after login", "User Login")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Login with empty username and password&quot;, &quot;User Login&quot;)">runScenario("Login with empty username and password", "User Login")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Login with invalid credentials&quot;, &quot;User Login&quot;)">runScenario("Login with invalid credentials", "User Login")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify Find Transactions page loads correctly&quot;, &quot;Find Transactions&quot;)">runScenario("Verify Find Transactions page loads correctly", "Find Transactions")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Successful user registration with valid details&quot;, &quot;User Registration&quot;)">runScenario("Successful user registration with valid details", "User Registration")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Login with empty username only&quot;, &quot;User Login&quot;)">runScenario("Login with empty username only", "User Login")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Registration with all empty fields&quot;, &quot;User Registration&quot;)">runScenario("Registration with all empty fields", "User Registration")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Registration with mismatched passwords&quot;, &quot;User Registration&quot;)">runScenario("Registration with mismatched passwords", "User Registration")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Registration with an already existing username&quot;, &quot;User Registration&quot;)">runScenario("Registration with an already existing username", "User Registration")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Login with invalid credentials&quot;, &quot;User Login&quot;)">runScenario("Login with invalid credentials", "User Login")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Successful login with valid credentials&quot;, &quot;User Login&quot;)">runScenario("Successful login with valid credentials", "User Login")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_BDD_Automation_Suite" title="com.parabank.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Login with invalid credentials&quot;, &quot;User Login&quot;)">runScenario("Login with invalid credentials", "User Login")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Parabank_BDD_Automation_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Parabank_BDD_Automation_Suite" class="panel Parabank_BDD_Automation_Suite">
+          <div class="suite-Parabank_BDD_Automation_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.parabank.runners.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Transfer with various invalid amounts&quot;, &quot;Transfer Funds Between Accounts&quot;)">
+                  </a> <!-- runScenario("Transfer with various invalid amounts", "Transfer Funds Between Accounts") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Transfer with various invalid amounts","Transfer Funds Between Accounts")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Error not displayed for amount: abc expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.appropriateErrorForAmount(CommonSteps.java:127)
+	at ✽.An appropriate error should be shown for amount &quot;abc&quot;(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/transfer_funds.feature:36)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Find transactions by amount&quot;, &quot;Find Transactions&quot;)">
+                  </a> <!-- runScenario("Find transactions by amount", "Find Transactions") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Find transactions by amount","Find Transactions")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator &apos;By.xpath: //button[@ng-click=&apos;criteria.searchType=&quot;amount&quot;&apos;]&apos; (tried for 20 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.parabank.utils.WaitUtil.waitForClickability(WaitUtil.java:33)
+	at com.parabank.pages.BasePage.click(BasePage.java:47)
+	at com.parabank.pages.TransactionPage.searchByAmount(TransactionPage.java:59)
+	at com.parabank.stepdefs.CommonSteps.userSearchesForTransactionsByAmount(CommonSteps.java:224)
+	at ✽.User searches for transactions with amount &quot;100&quot;(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/find_transactions.feature:16)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[@ng-click=&apos;criteria.searchType=&quot;amount&quot;&apos;]&quot;}
+  (Session info: chrome=147.0.7727.102)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f2162ad7e56a5acd14d3d658d1464b6a, findElement {using=xpath, value=//button[@ng-click=&apos;criteria.searchType=&quot;amount&quot;&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56799}, goog:processID: 19228, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56799/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f2162ad7e56a5acd14d3d658d1464b6a
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at com.parabank.utils.WaitUtil.waitForClickability(WaitUtil.java:33)
+	at com.parabank.pages.BasePage.click(BasePage.java:47)
+	at com.parabank.pages.TransactionPage.searchByAmount(TransactionPage.java:59)
+	at com.parabank.stepdefs.CommonSteps.userSearchesForTransactionsByAmount(CommonSteps.java:224)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:132)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.testng.TestNGCucumberRunner.runScenario(TestNGCucumberRunner.java:129)
+	at io.cucumber.testng.AbstractTestNGCucumberTests.runScenario(AbstractTestNGCucumberTests.java:35)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Attempt to transfer zero amount&quot;, &quot;Transfer Funds Between Accounts&quot;)">
+                  </a> <!-- runScenario("Attempt to transfer zero amount", "Transfer Funds Between Accounts") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Attempt to transfer zero amount","Transfer Funds Between Accounts")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Error message was not displayed for invalid amount. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.errorShouldBeDisplayedForInvalidAmount(CommonSteps.java:121)
+	at ✽.An error message should be displayed for invalid amount(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/transfer_funds.feature:30)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Open a new Checking account successfully&quot;, &quot;Open New Bank Account&quot;)">
+                  </a> <!-- runScenario("Open a new Checking account successfully", "Open New Bank Account") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Open a new Checking account successfully","Open New Bank Account")</span>
+                  <div class="stack-trace">java.lang.AssertionError: New account was not created. Success message not displayed. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.newAccountShouldBeCreated(CommonSteps.java:77)
+	at ✽.A new account should be created successfully(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/open_account.feature:25)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Apply for loans with different amounts&quot;, &quot;Request a Loan&quot;)">
+                  </a> <!-- runScenario("Apply for loans with different amounts", "Request a Loan") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Apply for loans with different amounts","Request a Loan")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Loan result table not displayed. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.loanResultShouldBeDisplayed(CommonSteps.java:196)
+	at ✽.Loan application result should be displayed(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/loan_request.feature:35)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Apply for loans with different amounts&quot;, &quot;Request a Loan&quot;)">
+                  </a> <!-- runScenario("Apply for loans with different amounts", "Request a Loan") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Apply for loans with different amounts","Request a Loan")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Loan result table not displayed. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.loanResultShouldBeDisplayed(CommonSteps.java:196)
+	at ✽.Loan application result should be displayed(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/loan_request.feature:35)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Successfully transfer funds between accounts&quot;, &quot;Transfer Funds Between Accounts&quot;)">
+                  </a> <!-- runScenario("Successfully transfer funds between accounts", "Transfer Funds Between Accounts") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Successfully transfer funds between accounts","Transfer Funds Between Accounts")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Transfer was not successful. &apos;Transfer Complete!&apos; message not displayed. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.transferShouldBeSuccessful(CommonSteps.java:109)
+	at ✽.Transfer should be completed successfully(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/transfer_funds.feature:17)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Apply for loan with very high amount&quot;, &quot;Request a Loan&quot;)">
+                  </a> <!-- runScenario("Apply for loan with very high amount", "Request a Loan") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Apply for loan with very high amount","Request a Loan")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Loan result table not displayed. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.loanResultShouldBeDisplayed(CommonSteps.java:196)
+	at ✽.Loan application result should be displayed(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/loan_request.feature:27)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Transfer a large amount between accounts&quot;, &quot;Transfer Funds Between Accounts&quot;)">
+                  </a> <!-- runScenario("Transfer a large amount between accounts", "Transfer Funds Between Accounts") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Transfer a large amount between accounts","Transfer Funds Between Accounts")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Transfer was not successful. &apos;Transfer Complete!&apos; message not displayed. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.transferShouldBeSuccessful(CommonSteps.java:109)
+	at ✽.Transfer should be completed successfully(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/transfer_funds.feature:24)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Pay bills to multiple payees&quot;, &quot;Bill Payment Service&quot;)">
+                  </a> <!-- runScenario("Pay bills to multiple payees", "Bill Payment Service") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Pay bills to multiple payees","Bill Payment Service")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Bill payment was not successful. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.billPaymentShouldBeSuccessful(CommonSteps.java:161)
+	at ✽.Bill payment should be completed successfully(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/bill_payment.feature:33)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Open a new Savings account successfully&quot;, &quot;Open New Bank Account&quot;)">
+                  </a> <!-- runScenario("Open a new Savings account successfully", "Open New Bank Account") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Open a new Savings account successfully","Open New Bank Account")</span>
+                  <div class="stack-trace">java.lang.AssertionError: New account was not created. Success message not displayed. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.newAccountShouldBeCreated(CommonSteps.java:77)
+	at ✽.A new account should be created successfully(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/open_account.feature:17)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Bill payment with empty payee name&quot;, &quot;Bill Payment Service&quot;)">
+                  </a> <!-- runScenario("Bill payment with empty payee name", "Bill Payment Service") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Bill payment with empty payee name","Bill Payment Service")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Payee name validation error not displayed. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.payeeNameValidationErrorShouldBeDisplayed(CommonSteps.java:173)
+	at ✽.Payee name validation error should be displayed(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/bill_payment.feature:25)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Successfully pay a bill with valid payee details&quot;, &quot;Bill Payment Service&quot;)">
+                  </a> <!-- runScenario("Successfully pay a bill with valid payee details", "Bill Payment Service") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Successfully pay a bill with valid payee details","Bill Payment Service")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Bill payment was not successful. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.billPaymentShouldBeSuccessful(CommonSteps.java:161)
+	at ✽.Bill payment should be completed successfully(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/bill_payment.feature:19)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Open multiple account types&quot;, &quot;Open New Bank Account&quot;)">
+                  </a> <!-- runScenario("Open multiple account types", "Open New Bank Account") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Open multiple account types","Open New Bank Account")</span>
+                  <div class="stack-trace">java.lang.AssertionError: New account was not created. Success message not displayed. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.newAccountShouldBeCreated(CommonSteps.java:77)
+	at ✽.A new account should be created successfully(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/open_account.feature:33)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Transfer with various invalid amounts&quot;, &quot;Transfer Funds Between Accounts&quot;)">
+                  </a> <!-- runScenario("Transfer with various invalid amounts", "Transfer Funds Between Accounts") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Transfer with various invalid amounts","Transfer Funds Between Accounts")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Error not displayed for amount: 0 expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.appropriateErrorForAmount(CommonSteps.java:127)
+	at ✽.An appropriate error should be shown for amount &quot;0&quot;(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/transfer_funds.feature:36)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Apply for a loan with valid amount and down payment&quot;, &quot;Request a Loan&quot;)">
+                  </a> <!-- runScenario("Apply for a loan with valid amount and down payment", "Request a Loan") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Apply for a loan with valid amount and down payment","Request a Loan")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Loan result table not displayed. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.loanResultShouldBeDisplayed(CommonSteps.java:196)
+	at ✽.Loan application result should be displayed(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/loan_request.feature:18)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Apply for loans with different amounts&quot;, &quot;Request a Loan&quot;)">
+                  </a> <!-- runScenario("Apply for loans with different amounts", "Request a Loan") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Apply for loans with different amounts","Request a Loan")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Loan result table not displayed. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.loanResultShouldBeDisplayed(CommonSteps.java:196)
+	at ✽.Loan application result should be displayed(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/loan_request.feature:35)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Transfer with various invalid amounts&quot;, &quot;Transfer Funds Between Accounts&quot;)">
+                  </a> <!-- runScenario("Transfer with various invalid amounts", "Transfer Funds Between Accounts") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Transfer with various invalid amounts","Transfer Funds Between Accounts")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Error not displayed for amount: -100 expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.appropriateErrorForAmount(CommonSteps.java:127)
+	at ✽.An appropriate error should be shown for amount &quot;-100&quot;(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/transfer_funds.feature:36)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Open multiple account types&quot;, &quot;Open New Bank Account&quot;)">
+                  </a> <!-- runScenario("Open multiple account types", "Open New Bank Account") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Open multiple account types","Open New Bank Account")</span>
+                  <div class="stack-trace">java.lang.AssertionError: New account was not created. Success message not displayed. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.newAccountShouldBeCreated(CommonSteps.java:77)
+	at ✽.A new account should be created successfully(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/open_account.feature:33)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Find transactions by date range&quot;, &quot;Find Transactions&quot;)">
+                  </a> <!-- runScenario("Find transactions by date range", "Find Transactions") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Find transactions by date range","Find Transactions")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator &apos;By.xpath: //button[@ng-click=&apos;criteria.searchType=&quot;date&quot;&apos;]&apos; (tried for 20 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.parabank.utils.WaitUtil.waitForClickability(WaitUtil.java:33)
+	at com.parabank.pages.BasePage.click(BasePage.java:47)
+	at com.parabank.pages.TransactionPage.searchByDateRange(TransactionPage.java:65)
+	at com.parabank.stepdefs.CommonSteps.userSearchesForTransactionsByDateRange(CommonSteps.java:229)
+	at ✽.User searches for transactions between &quot;01-01-2024&quot; and &quot;12-31-2024&quot;(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/find_transactions.feature:22)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[@ng-click=&apos;criteria.searchType=&quot;date&quot;&apos;]&quot;}
+  (Session info: chrome=147.0.7727.102)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9a10b614058373105f7fbc8e0178c759, findElement {using=xpath, value=//button[@ng-click=&apos;criteria.searchType=&quot;date&quot;&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56828}, goog:processID: 21156, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56828/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9a10b614058373105f7fbc8e0178c759
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at com.parabank.utils.WaitUtil.waitForClickability(WaitUtil.java:33)
+	at com.parabank.pages.BasePage.click(BasePage.java:47)
+	at com.parabank.pages.TransactionPage.searchByDateRange(TransactionPage.java:65)
+	at com.parabank.stepdefs.CommonSteps.userSearchesForTransactionsByDateRange(CommonSteps.java:229)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:132)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.testng.TestNGCucumberRunner.runScenario(TestNGCucumberRunner.java:129)
+	at io.cucumber.testng.AbstractTestNGCucumberTests.runScenario(AbstractTestNGCucumberTests.java:35)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Pay bills to multiple payees&quot;, &quot;Bill Payment Service&quot;)">
+                  </a> <!-- runScenario("Pay bills to multiple payees", "Bill Payment Service") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Pay bills to multiple payees","Bill Payment Service")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Bill payment was not successful. expected [true] but found [false]
+	at com.parabank.stepdefs.CommonSteps.billPaymentShouldBeSuccessful(CommonSteps.java:161)
+	at ✽.Bill payment should be completed successfully(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/bill_payment.feature:33)
+... Removed 3 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Find transaction by transaction ID&quot;, &quot;Find Transactions&quot;)">
+                  </a> <!-- runScenario("Find transaction by transaction ID", "Find Transactions") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Find transaction by transaction ID","Find Transactions")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator &apos;By.xpath: //button[@ng-click=&apos;criteria.searchType=&quot;id&quot;&apos;]&apos; (tried for 20 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.parabank.utils.WaitUtil.waitForClickability(WaitUtil.java:33)
+	at com.parabank.pages.BasePage.click(BasePage.java:47)
+	at com.parabank.pages.TransactionPage.searchByTransactionId(TransactionPage.java:70)
+	at com.parabank.stepdefs.CommonSteps.userSearchesForTransactionById(CommonSteps.java:234)
+	at ✽.User searches for transaction with ID &quot;12345&quot;(file:///C:/Users/DELL/eclipse-workspace/ParabankBDDFramework/src/test/resources/features/find_transactions.feature:28)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[@ng-click=&apos;criteria.searchType=&quot;id&quot;&apos;]&quot;}
+  (Session info: chrome=147.0.7727.102)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [26e2358fabfa44cf6170d88165fe8f95, findElement {using=xpath, value=//button[@ng-click=&apos;criteria.searchType=&quot;id&quot;&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56856}, goog:processID: 4364, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56856/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 26e2358fabfa44cf6170d88165fe8f95
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at com.parabank.utils.WaitUtil.waitForClickability(WaitUtil.java:33)
+	at com.parabank.pages.BasePage.click(BasePage.java:47)
+	at com.parabank.pages.TransactionPage.searchByTransactionId(TransactionPage.java:70)
+	at com.parabank.stepdefs.CommonSteps.userSearchesForTransactionById(CommonSteps.java:234)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:132)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.testng.TestNGCucumberRunner.runScenario(TestNGCucumberRunner.java:129)
+	at io.cucumber.testng.AbstractTestNGCucumberTests.runScenario(AbstractTestNGCucumberTests.java:35)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Parabank_BDD_Automation_Suite-class-failed -->
+          <div class="suite-Parabank_BDD_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.runners.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Successful logout after login&quot;, &quot;User Login&quot;)">
+                  </a> <!-- runScenario("Successful logout after login", "User Login") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Successful logout after login","User Login")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Login with empty username and password&quot;, &quot;User Login&quot;)">
+                  </a> <!-- runScenario("Login with empty username and password", "User Login") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Login with empty username and password","User Login")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Login with invalid credentials&quot;, &quot;User Login&quot;)">
+                  </a> <!-- runScenario("Login with invalid credentials", "User Login") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Login with invalid credentials","User Login")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify Find Transactions page loads correctly&quot;, &quot;Find Transactions&quot;)">
+                  </a> <!-- runScenario("Verify Find Transactions page loads correctly", "Find Transactions") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify Find Transactions page loads correctly","Find Transactions")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Successful user registration with valid details&quot;, &quot;User Registration&quot;)">
+                  </a> <!-- runScenario("Successful user registration with valid details", "User Registration") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Successful user registration with valid details","User Registration")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Login with empty username only&quot;, &quot;User Login&quot;)">
+                  </a> <!-- runScenario("Login with empty username only", "User Login") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Login with empty username only","User Login")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Registration with all empty fields&quot;, &quot;User Registration&quot;)">
+                  </a> <!-- runScenario("Registration with all empty fields", "User Registration") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Registration with all empty fields","User Registration")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Registration with mismatched passwords&quot;, &quot;User Registration&quot;)">
+                  </a> <!-- runScenario("Registration with mismatched passwords", "User Registration") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Registration with mismatched passwords","User Registration")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Registration with an already existing username&quot;, &quot;User Registration&quot;)">
+                  </a> <!-- runScenario("Registration with an already existing username", "User Registration") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Registration with an already existing username","User Registration")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Login with invalid credentials&quot;, &quot;User Login&quot;)">
+                  </a> <!-- runScenario("Login with invalid credentials", "User Login") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Login with invalid credentials","User Login")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Successful login with valid credentials&quot;, &quot;User Login&quot;)">
+                  </a> <!-- runScenario("Successful login with valid credentials", "User Login") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Successful login with valid credentials","User Login")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Login with invalid credentials&quot;, &quot;User Login&quot;)">
+                  </a> <!-- runScenario("Login with invalid credentials", "User Login") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Login with invalid credentials","User Login")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Parabank_BDD_Automation_Suite-class-passed -->
+        </div> <!-- panel Parabank_BDD_Automation_Suite -->
+        <div panel-name="test-xml-Parabank_BDD_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\DELL\eclipse-workspace\ParabankBDDFramework\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Parabank BDD Automation Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Parabank Full Regression Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.parabank.runners.TestRunner&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Parabank Full Regression Tests --&gt;
+&lt;/suite&gt; &lt;!-- Parabank BDD Automation Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Parabank_BDD_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Parabank BDD Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Parabank Full Regression Tests (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Parabank_BDD_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Parabank BDD Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">cucumber</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">runScenario</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Parabank_BDD_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Parabank BDD Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Parabank_BDD_Automation_Suite');
+function tableData_Parabank_BDD_Automation_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(34);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'runScenario')
+data.setCell(0, 2, 'com.parabank.runners.TestRunner')
+data.setCell(0, 3, 93394);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'runScenario')
+data.setCell(1, 2, 'com.parabank.runners.TestRunner')
+data.setCell(1, 3, 38039);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'runScenario')
+data.setCell(2, 2, 'com.parabank.runners.TestRunner')
+data.setCell(2, 3, 37917);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'runScenario')
+data.setCell(3, 2, 'com.parabank.runners.TestRunner')
+data.setCell(3, 3, 37691);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'runScenario')
+data.setCell(4, 2, 'com.parabank.runners.TestRunner')
+data.setCell(4, 3, 19191);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'runScenario')
+data.setCell(5, 2, 'com.parabank.runners.TestRunner')
+data.setCell(5, 3, 18052);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'runScenario')
+data.setCell(6, 2, 'com.parabank.runners.TestRunner')
+data.setCell(6, 3, 17366);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'runScenario')
+data.setCell(7, 2, 'com.parabank.runners.TestRunner')
+data.setCell(7, 3, 17316);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'runScenario')
+data.setCell(8, 2, 'com.parabank.runners.TestRunner')
+data.setCell(8, 3, 17201);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'runScenario')
+data.setCell(9, 2, 'com.parabank.runners.TestRunner')
+data.setCell(9, 3, 17139);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'runScenario')
+data.setCell(10, 2, 'com.parabank.runners.TestRunner')
+data.setCell(10, 3, 9497);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'runScenario')
+data.setCell(11, 2, 'com.parabank.runners.TestRunner')
+data.setCell(11, 3, 9362);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'runScenario')
+data.setCell(12, 2, 'com.parabank.runners.TestRunner')
+data.setCell(12, 3, 8148);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'runScenario')
+data.setCell(13, 2, 'com.parabank.runners.TestRunner')
+data.setCell(13, 3, 8036);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'runScenario')
+data.setCell(14, 2, 'com.parabank.runners.TestRunner')
+data.setCell(14, 3, 7725);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'runScenario')
+data.setCell(15, 2, 'com.parabank.runners.TestRunner')
+data.setCell(15, 3, 7483);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'runScenario')
+data.setCell(16, 2, 'com.parabank.runners.TestRunner')
+data.setCell(16, 3, 7414);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'runScenario')
+data.setCell(17, 2, 'com.parabank.runners.TestRunner')
+data.setCell(17, 3, 7225);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'runScenario')
+data.setCell(18, 2, 'com.parabank.runners.TestRunner')
+data.setCell(18, 3, 7215);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'runScenario')
+data.setCell(19, 2, 'com.parabank.runners.TestRunner')
+data.setCell(19, 3, 7160);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'runScenario')
+data.setCell(20, 2, 'com.parabank.runners.TestRunner')
+data.setCell(20, 3, 7105);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'runScenario')
+data.setCell(21, 2, 'com.parabank.runners.TestRunner')
+data.setCell(21, 3, 6974);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'runScenario')
+data.setCell(22, 2, 'com.parabank.runners.TestRunner')
+data.setCell(22, 3, 6957);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'runScenario')
+data.setCell(23, 2, 'com.parabank.runners.TestRunner')
+data.setCell(23, 3, 6953);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'runScenario')
+data.setCell(24, 2, 'com.parabank.runners.TestRunner')
+data.setCell(24, 3, 6944);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'runScenario')
+data.setCell(25, 2, 'com.parabank.runners.TestRunner')
+data.setCell(25, 3, 6884);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'runScenario')
+data.setCell(26, 2, 'com.parabank.runners.TestRunner')
+data.setCell(26, 3, 6624);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'runScenario')
+data.setCell(27, 2, 'com.parabank.runners.TestRunner')
+data.setCell(27, 3, 5953);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'runScenario')
+data.setCell(28, 2, 'com.parabank.runners.TestRunner')
+data.setCell(28, 3, 5889);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'runScenario')
+data.setCell(29, 2, 'com.parabank.runners.TestRunner')
+data.setCell(29, 3, 5591);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'runScenario')
+data.setCell(30, 2, 'com.parabank.runners.TestRunner')
+data.setCell(30, 3, 5483);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'runScenario')
+data.setCell(31, 2, 'com.parabank.runners.TestRunner')
+data.setCell(31, 3, 5412);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'runScenario')
+data.setCell(32, 2, 'com.parabank.runners.TestRunner')
+data.setCell(32, 3, 5340);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'runScenario')
+data.setCell(33, 2, 'com.parabank.runners.TestRunner')
+data.setCell(33, 3, 5300);
+window.suiteTableData['Parabank_BDD_Automation_Suite']= { tableData: data, tableDiv: 'times-div-Parabank_BDD_Automation_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 7 minutes</span>
+              <div id="times-div-Parabank_BDD_Automation_Suite">
+              </div> <!-- times-div-Parabank_BDD_Automation_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Parabank_BDD_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Parabank BDD Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Parabank_BDD_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Parabank_BDD_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.runners.TestRunner</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@41991619)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Successfully pay a bill with valid payee details", "Bill Payment Service")</span>
+                <span class="method-start">4214 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Bill payment with empty payee name", "Bill Payment Service")</span>
+                <span class="method-start">97622 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Pay bills to multiple payees", "Bill Payment Service")</span>
+                <span class="method-start">105356 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Pay bills to multiple payees", "Bill Payment Service")</span>
+                <span class="method-start">114859 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Find transactions by amount", "Find Transactions")</span>
+                <span class="method-start">124226 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Find transactions by date range", "Find Transactions")</span>
+                <span class="method-start">161933 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Find transaction by transaction ID", "Find Transactions")</span>
+                <span class="method-start">199986 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify Find Transactions page loads correctly", "Find Transactions")</span>
+                <span class="method-start">237927 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Apply for a loan with valid amount and down payment", "Request a Loan")</span>
+                <span class="method-start">245093 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Apply for loan with very high amount", "Request a Loan")</span>
+                <span class="method-start">264298 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Apply for loans with different amounts", "Request a Loan")</span>
+                <span class="method-start">281667 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Apply for loans with different amounts", "Request a Loan")</span>
+                <span class="method-start">298875 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Apply for loans with different amounts", "Request a Loan")</span>
+                <span class="method-start">316193 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Successful login with valid credentials", "User Login")</span>
+                <span class="method-start">333337 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Login with invalid credentials", "User Login")</span>
+                <span class="method-start">338932 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Login with invalid credentials", "User Login")</span>
+                <span class="method-start">344827 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Login with invalid credentials", "User Login")</span>
+                <span class="method-start">350245 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Login with empty username and password", "User Login")</span>
+                <span class="method-start">355730 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Login with empty username only", "User Login")</span>
+                <span class="method-start">361072 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Successful logout after login", "User Login")</span>
+                <span class="method-start">366375 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Open a new Savings account successfully", "Open New Bank Account")</span>
+                <span class="method-start">373001 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Open a new Checking account successfully", "Open New Bank Account")</span>
+                <span class="method-start">379978 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Open multiple account types", "Open New Bank Account")</span>
+                <span class="method-start">387086 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Open multiple account types", "Open New Bank Account")</span>
+                <span class="method-start">393973 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Successful user registration with valid details", "User Registration")</span>
+                <span class="method-start">400919 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Registration with all empty fields", "User Registration")</span>
+                <span class="method-start">408957 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Registration with an already existing username", "User Registration")</span>
+                <span class="method-start">414912 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Registration with mismatched passwords", "User Registration")</span>
+                <span class="method-start">432966 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Successfully transfer funds between accounts", "Transfer Funds Between Accounts")</span>
+                <span class="method-start">441116 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Transfer a large amount between accounts", "Transfer Funds Between Accounts")</span>
+                <span class="method-start">448531 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Attempt to transfer zero amount", "Transfer Funds Between Accounts")</span>
+                <span class="method-start">456015 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Transfer with various invalid amounts", "Transfer Funds Between Accounts")</span>
+                <span class="method-start">462971 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Transfer with various invalid amounts", "Transfer Funds Between Accounts")</span>
+                <span class="method-start">470198 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Transfer with various invalid amounts", "Transfer Funds Between Accounts")</span>
+                <span class="method-start">477416 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">484382 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

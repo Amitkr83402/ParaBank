@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+  ============================================================
+  Parabank BDD Framework - TestNG Suite Configuration
+  ============================================================
+  Suites available:
+    - Full Regression Suite (default)
+    - Smoke Suite
+    - Module-specific suites
+  ============================================================
+-->
+
+<suite name="Parabank BDD Automation Suite" verbose="1" parallel="false">
+
+    <!-- ── Full Regression Suite ── -->
+    <test name="Parabank Full Regression Tests">
+        <classes>
+            <class name="com.parabank.runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
