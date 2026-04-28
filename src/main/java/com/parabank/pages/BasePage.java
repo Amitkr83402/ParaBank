@@ -10,10 +10,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.Select;
 
-/**
- * BasePage - Parent class for all Page Object classes.
- * Contains reusable Selenium interactions.
- */
+
 public abstract class BasePage {
 
     protected WebDriver driver;
